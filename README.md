@@ -29,7 +29,7 @@
 - **[Crafty](https://github.com/steveshibh/Crafty-Chatbot)** — Responsive Dual-Role Messaging Mini-Widget `[JavaScript, CSS3, HTML5]` · [Live Demo](https://steveshibh.github.io/Crafty-Chatbot/)
 - **[Visual Vox](https://github.com/steveshibh/Visual-vox)** — GenAI solution for the visually impaired `[Python, Multimodal AI, TTS/STT]`
 - **Inference & Quantization Engine & Memory Profiler**  (C++ Edge AI & Low-Level Systems)
-- **V-AI Adaptive Testing AI System**  (RAG-based Circuit Theory & Mathematics Practice Assistant) *(In Progress)*
+- **V-AI Adaptive Testing AI System**  (RAG-based Circuit Theory & Mathematics Practice Assistant)
 - **PuddleVision**  (Computer Vision system tracking basketball court availability)
 - **Netflix AI Recommendation System** (Machine Learning & Collaborative Filtering)
 
