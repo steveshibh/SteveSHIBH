@@ -31,7 +31,7 @@
 - **Inference & Quantization Engine & Memory Profiler**  (C++ Edge AI & Low-Level Systems)
 - **V-AI Adaptive Testing AI System**  (RAG-based Circuit Theory & Mathematics Practice Assistant)
 - **PuddleVision**  (Computer Vision system tracking basketball court availability)
-- **Netflix AI Recommendation System** (Machine Learning & Collaborative Filtering)
+- **Netflix AI Recommendation System** (Machine Learning & Collaborative Filtering on Netflix Recommendation)
 
 ---
 
